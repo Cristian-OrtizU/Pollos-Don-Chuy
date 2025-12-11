@@ -1,0 +1,295 @@
+main {
+  flex: 1;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background-color: #fff176;
+  color: black;
+  font-family: "Cal Sans", sans-serif;
+  font-style: normal;
+  display: flex;
+  flex-direction: column;
+}
+.iconos {
+    display: flex;
+    align-items: center; /* Centra verticalmente los íconos */
+    gap: 1rem; /* Espacio entre íconos */
+    }
+.barra-superior {
+  background-color: red;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+}
+
+.barra-superior img {
+  height: 100px;
+}
+
+.barra-superior .buscador {
+  flex-grow: 1;
+  margin: 0 20px;
+}
+
+.barra-superior .buscador input {
+  width: 100%;
+  padding: 6px;
+  border-radius: 5px;
+  border: none;
+}
+
+p {
+  text-align: justify;
+}
+
+.barra-superior .iconos button,
+.barra-superior .iconos a {
+  margin-left: 10px;
+  color: white;
+  text-decoration: none;
+  text-align: center;
+  font-size: 0.8rem;
+}
+
+.navegacion {
+  background-color: red;
+  text-align: center;
+  padding: 10px 0;
+}
+
+.navegacion .btn {
+  color: white;
+  font-weight: bold;
+  font-size: 1.2rem;
+  margin: 0 20px;
+}
+
+.resaltado {
+  color: #ffca28;
+  font-size: 2rem;
+  text-align: center;
+}
+
+.sub-resaltado {
+  font-size: 2rem;
+  color: #6d1b7b;
+  font-weight: bold;
+  text-align: center;
+}
+
+.boton-pedido {
+  background-color: orange;
+  padding: 2rem;
+  text-align: center;
+}
+
+footer {
+  background-color: #c62828;
+  color: white;
+  font-weight: bold;
+  padding: 1rem;
+  margin-top: auto;
+  margin-bottom: 0%;
+}
+
+.footer_bt {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 1rem;
+  flex: unset;
+  max-width: unset;
+}
+
+.footer_bt a {
+  color: white !important;
+  font-weight: bold;
+  text-decoration: none;
+  text-align: left;
+  padding: 0;
+  background: none;
+  border: none;
+}
+
+.footer_bt a:hover {
+  color: #ffcccb;
+  text-decoration: underline;
+}
+
+.iconos-redes i {
+  font-size: 2rem;
+  margin: 0 10px;
+}
+
+.bienvenida {
+  color: rgb(0, 0, 0);
+  font-family: 'Courier New', monospace;
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 9999;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.6);
+}
+
+.modal-contenido {
+  background-color: #dcdcdc;
+  margin: 5% auto;
+  padding: 25px 30px;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 400px;
+}
+
+.modal-contenido h3 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.modal-contenido label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.modal-contenido input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border-radius: 6px;
+  border: none;
+  font-size: 16px;
+  font-family: 'Minecraft', sans-serif;
+}
+
+.btn-confirmar {
+  background-color: #f26522;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin-top: 20px;
+  font-weight: bold;
+  font-size: 18px;
+  width: 100%;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* -------------------- MEDIA QUERIES RESPONSIVAS -------------------- */
+
+/* Teléfonos pequeños (menos de 600px) */
+@media (max-width: 600px) {
+  .barra-superior {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 10px;
+  }
+
+  .barra-superior img {
+    height: 60px;
+  }
+
+  .barra-superior .buscador {
+    width: 100%;
+    margin: 10px 0;
+  }
+
+  .barra-superior .iconos {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+  }
+
+  .navegacion .btn {
+    display: block;
+    margin: 10px auto;
+    font-size: 1rem;
+  }
+
+  .resaltado,
+  .sub-resaltado {
+    font-size: 1.5rem;
+  }
+
+  .boton-pedido {
+    padding: 1rem;
+  }
+
+  .modal-contenido {
+    width: 95%;
+  }
+
+  .footer_bt {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .footer_bt a {
+    margin-bottom: 10px;
+  }
+
+  .iconos-redes i {
+    font-size: 1.5rem;
+  }
+}
+
+/* Tabletas (601px a 1024px) */
+@media (min-width: 601px) and (max-width: 1024px) {
+  .barra-superior img {
+    height: 80px;
+  }
+
+  .barra-superior .buscador {
+    margin: 0 10px;
+  }
+
+  .navegacion .btn {
+    font-size: 1.1rem;
+    margin: 0 10px;
+  }
+
+  .resaltado,
+  .sub-resaltado {
+    font-size: 1.8rem;
+  }
+
+  .footer_bt {
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+  }
+
+  .iconos-redes i {
+    font-size: 1.8rem;
+  }
+}
+
+/* Laptops (1025px en adelante) */
+@media (min-width: 1025px) {
+  .barra-superior .buscador {
+    max-width: 400px;
+  }
+
+  .navegacion .btn {
+    font-size: 1.2rem;
+  }
+
+  .resaltado,
+  .sub-resaltado {
+    font-size: 2rem;
+  }
+}
+
+
